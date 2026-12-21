@@ -79,6 +79,24 @@ parameters:
 			path: src/ImageStorage.php
 
 		-
+			message: '#^Offset 1 might not exist on array\{\}\|list\{0\: non\-falsy\-string, 1\?\: ''''\|numeric\-string, 2\?\: ''''\|numeric\-string, 3\?\: ''''\|non\-falsy\-string, 4\?\: ''''\|numeric\-string, 5\?\: ''''\|numeric\-string, 6\?\: ''''\|numeric\-string, 7\?\: numeric\-string\}\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: src/ImageStorage.php
+
+		-
+			message: '#^Offset 2 might not exist on array\{\}\|array\{non\-falsy\-string, string, non\-falsy\-string\}\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: src/ImageStorage.php
+
+		-
+			message: '#^Offset 2 might not exist on array\{\}\|list\{0\: non\-falsy\-string, 1\?\: ''''\|numeric\-string, 2\?\: ''''\|numeric\-string, 3\?\: ''''\|non\-falsy\-string, 4\?\: ''''\|numeric\-string, 5\?\: ''''\|numeric\-string, 6\?\: ''''\|numeric\-string, 7\?\: numeric\-string\}\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: src/ImageStorage.php
+
+		-
 			message: '#^Only booleans are allowed in &&, int given on the right side\.$#'
 			identifier: booleanAnd.rightNotBoolean
 			count: 1
@@ -115,6 +133,12 @@ parameters:
 			path: src/ImageStorage.php
 
 		-
+			message: '#^Parameter \#1 \$haystack of function strpos expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/ImageStorage.php
+
+		-
 			message: '#^Parameter \#1 \$identifier of static method Contributte\\ImageStorage\\ImageNameScript\:\:fromIdentifier\(\) expects string, mixed given\.$#'
 			identifier: argument.type
 			count: 1
@@ -139,15 +163,33 @@ parameters:
 			path: src/ImageStorage.php
 
 		-
+			message: '#^Parameter \#1 of callable passed to call_user_func_array\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/ImageStorage.php
+
+		-
+			message: '#^Parameter \#2 \$array of function implode expects array\<string\>, array\<int, mixed\> given\.$#'
+			identifier: argument.type
+			count: 2
+			path: src/ImageStorage.php
+
+		-
 			message: '#^Parameter \#2 \$quality of method Nette\\Utils\\Image\:\:save\(\) expects int\|null, mixed given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/ImageStorage.php
 
 		-
-			message: '#^Parameter \#3 \$checksum of method Contributte\\ImageStorage\\ImageStorage\:\:getSavePath\(\) expects string, mixed given\.$#'
+			message: '#^Parameter \#2 \$string of function explode expects string, mixed given\.$#'
 			identifier: argument.type
-			count: 2
+			count: 1
+			path: src/ImageStorage.php
+
+		-
+			message: '#^Parameter \#2 \$subject of function preg_match expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
 			path: src/ImageStorage.php
 
 		-
@@ -163,9 +205,9 @@ parameters:
 			path: src/ImageStorage.php
 
 		-
-			message: '#^Parameter \#5 \$props of class Contributte\\ImageStorage\\Image constructor expects array\<bool\|Contributte\\ImageStorage\\ImageNameScript\|string\|null\>, array\<string, mixed\> given\.$#'
-			identifier: argument.type
-			count: 2
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
 			path: src/ImageStorage.php
 
 		-
@@ -181,15 +223,9 @@ parameters:
 			path: src/ImageStorage.php
 
 		-
-			message: '#^Undefined variable\: \$i$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/ImageStorage.php
-
-		-
 			message: '#^Variable \$i might not be defined\.$#'
 			identifier: variable.undefined
-			count: 1
+			count: 3
 			path: src/ImageStorage.php
 
 		-
